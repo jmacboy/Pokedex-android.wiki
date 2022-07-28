@@ -1,4 +1,4 @@
-# Model View Presenter (MVVM)
+# Model View ViewModel (MVVM)
 
 ### What is MVVM?
 
